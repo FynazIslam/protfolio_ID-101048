@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <!-- link to fontawesome for inserting social media icons -->
+     <link rel="stylesheet" href=" https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" 
+     integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+     crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <!-- link to css file -->
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+     <nav class="navbar">
+        <a href="#home" class="logo">WebDev</a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <!-- Hero Section-->
+     <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Full-Stack Developer</h1>
+            <p>Building digital experiences that merge creativity with technology</p> <p class="highlight">Specializing in modern web development</p>
+            <a href="#contact" class="cta-button">Let's Connect</a>
+        </div>
+        <div class="hero-image">
+            <img src="profile.jpg" alt="Profile" class="profile-img">
+        </div>
+    </section>
+    
+    <!--Skills Section-->
+    <section id="skills" class="skills">
+        <h2>Technical Expertise</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class="fas fa-code"></i>
+                <h3>Frontend Development</h3>
+                <p>React, Vue, HTML5, CSS3, JavaScript</p> </div>
+                <div class="skill-card">
+                    <i class="fas fa-server"></i>
+                    <h3>Backend Development</h3>
+                    <p>Node.js, Python, MongoDB, PostgreSQL</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-paint-brush"></i>
+                    <h3>UI/UX Design</h3>
+                    <p>Figma, Adobe XD, Prototyping, User Testing</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+         <section id="projects" class="projects">
+            <h2>My Recent Projects</h2>
+            <p class="section-subtitle">
+                A collection of projects showcasing my web development skills
+            </p>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                 <div class="project-card">
+                    <div class="project-header">
+                        <i class="fas fa-user-md"></i>
+                        <h3>Doctor Appointment System</h3>
+                    </div>
+                    <p>
+                        A web-based appointment booking system built with PHP and MySQL 
+                        that allows users to register, book, and manage doctor 
+                        appointments efficiently.
+                    </p>
+                    <div class="project-tags">
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+                    <a href="#" class="project-btn">View Project</a>
+                </div>
+                <!-- Project 2 -->
+                 <div class="project-card">
+                    <div class="project-header">
+                        <i class="fas fa-book"></i>
+                        <h3>Online Library Management</h3>
+                    </div>
+                    <p>
+                        A CRUD-based library management system that enables book 
+                        cataloging, issuing, return tracking, and admin control.
+                    </p>
+                    <div class="project-tags">
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                        <span>CRUD</span>
+                        <span>Bootstrap</span>
+                    </div>
+                    <a href="#" class="project-btn">View Project</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+         <section id="contact" class="contact-section">
+            <h2 class="contact-title">Get In Touch</h2>
+            <p class="contact-subtitle">
+                Let's discuss your project or just say hello 👋
+            </p>
+            <div class="contact-container">
+                <!-- LEFT INFO -->
+                 <div class="contact-left">
+                    <p class="contact-intro">
+                        <strong>Feel free to talk!</strong>
+                    </p>
+                    <p>
+                        If you want to discuss a project or schedule a meeting with me,
+                        just fill out the form.
+                    </p>
+                    <div class="contact-details">
+                        <p><i class="fas fa-envelope"></i> fynaz.07@gmail.com</p>
+                        <p><i class="fas fa-phone"></i> +880 1235 678903</p>
+                        <p><i class="fas fa-location-dot"></i> Adarsha-Shadar, Cumilla</p>
+                    </div>
+                </div>
+                <!-- RIGHT FORM -->
+                 <div class="contact-card">
+                    <form class="contact-form">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea rows="5" placeholder="Your Message" required></textarea>
+                        <button type="submit" class="cta-button">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Footer -->
+         <footer>
+            <p>&copy; 2025 WebDev. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+            </div>
+        </footer>
+        
+        <!-- link to javascript file -->
+         <script src="script.js"></script>
+</body>
+</html>
